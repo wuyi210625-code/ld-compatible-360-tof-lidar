@@ -5,7 +5,8 @@
 一套完整可复现的 360° 激光雷达采集方案：ESP32 透传桥 + 浏览器上位机 + Python 工具链 + 诊断固件。
 
 > **只想用，不想翻源码？** 直接下载压缩包：
-> **[LD360-TOF-Lidar-Package.zip](https://github.com/wuyi210625-code/ld-compatible-360-tof-lidar/raw/main/LD360-TOF-Lidar-Package.zip)**
+> **[LD360-TOF-Lidar-Package.zip](https://github.com/wuyi210625-code/ld-compatible-360-tof-lidar/releases/download/v1.0.0/LD360-TOF-Lidar-Package.zip)**
+> （或进 [Releases](https://github.com/wuyi210625-code/ld-compatible-360-tof-lidar/releases) 页面点 Assets 下载）
 > 解压 → 烧固件 → 双击 `启动上位机.bat`，文件全在里面。
 
 ![点云示例](docs/images/cloud_polar.png)
